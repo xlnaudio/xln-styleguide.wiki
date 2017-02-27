@@ -1,5 +1,3 @@
-# [XLN Code Style Guide](../README.md) - Git Repository
-
 > Guide for our Git repository workflow
 
 ## Table of Contents
