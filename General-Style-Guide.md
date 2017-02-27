@@ -1,5 +1,3 @@
-# [XLN Code Style Guide](../README.md) - General
-
 > Code style guidelines that apply to all programming languages at XLN Audio
 
 ## Table of Contents 
