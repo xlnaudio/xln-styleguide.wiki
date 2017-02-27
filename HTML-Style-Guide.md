@@ -1,5 +1,3 @@
-# [XLN Code Style Guide](../README.md) - HTML
-
 > Style guide for HTML at XLN Audio. Inspired by the [Google HTML/CSS Style Guide](https://google.github.io/styleguide/htmlcssguide.xml#HTML_Formatting_Rules)
 
 ## Table of Contents 
