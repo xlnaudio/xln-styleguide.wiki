@@ -65,16 +65,6 @@ use OtherVendor\OtherPackage\BazClass;
     * In the argument list, there MUST NOT be a space before each comma, and there MUST be one space after each comma.
     * Method arguments with default values MUST go at the end of the argument list.
     * Opening braces for methods MUST go on the next line, and closing braces MUST go on the next line after the body.
-* _Control Structures_
-    * Control structure keywords MUST have one space after them.
-    * Opening parentheses for control structures MUST NOT have a space after them, and closing parentheses for control structures MUST NOT have a space before.
-    * There MUST be one space between the closing parenthesis and the opening brace
-    * Opening braces for control structures MUST go on the same line, and closing braces MUST go on the next line after the body.
-    * The structure body MUST be indented once
-    * The keyword `elseif` SHOULD be used instead of `else if` so that all control keywords look like single words.
-    * There MUST be a `//no break` comment when fall-through is intentional in a non-empty case body.
-
-Class and method example:
 ```php
 class ClassName extends ParentClass implements \ArrayAccess, \Countable
 {
@@ -86,35 +76,51 @@ class ClassName extends ParentClass implements \ArrayAccess, \Countable
     }
 }
 ```
-Control structure example:
+* _Function Calls_
+    * There MUST NOT be a space between the method or function name and the opening parenthesis.
+    * There MUST NOT be a space after the opening or before the closing parenthesis.
+    * The argument list MUST NOT have a space before each comma, and MUST have one space after each comma.
+
+```php
+bar();
+$foo->bar($arg1);
+Foo::bar($arg2, $arg3);
+```
+
+* _Control Structures_
+    * Control structure keywords MUST have one space after them.
+    * Opening parentheses for control structures MUST NOT have a space after them, and closing parentheses for control structures MUST NOT have a space before.
+    * There MUST be one space between the closing parenthesis and the opening brace
+    * Opening braces for control structures MUST go on the same line, and closing braces MUST go on the next line after the body.
+    * The structure body MUST be indented once
+    * The keyword `elseif` SHOULD be used instead of `else if` so that all control keywords look like single words.
+    * There MUST be a `// no break` comment when fall-through is intentional in a non-empty case body.
+
 ```php
 if ($expr1) {
     // if body
 } else if ($expr2) {
     // else if body;
 }
-
-switch ($expr) {
-    case 0:
-        echo 'First case, with a break';
-        break;
-    case 1:
-        echo 'Second case, which falls through';
-        // no break
-    default:
-        echo 'Default case';
-        break;
-}
 ```
-Function call examples:
+
+* _Closures_
+    * Closures MUST be declared with a space after the `function` keyword, and a space before and after the `use` keyword.
+    * Argument lists and variable lists MAY be split across multiple lines, where each subsequent line is indented once.
+
 ```php
-<?php
-bar();
-$foo->bar($arg1);
-Foo::bar($arg2, $arg3);
+$closureWithArgs = function ($arg1, $arg2) {
+    // body
+};
+
+$closureWithArgsAndVars = function ($arg1, $arg2) use ($var1, $var2) {
+    // body
+};
 ```
 
-**Code example:**
+---
+
+**General Code example:**
 ```php
 <?php
 namespace Vendor\Package;
@@ -141,4 +147,5 @@ class Foo extends Bar implements FooInterface
         // method body
     }
 }
+
 ```
