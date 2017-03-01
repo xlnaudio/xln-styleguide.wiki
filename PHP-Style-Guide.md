@@ -51,16 +51,30 @@ use OtherVendor\OtherPackage\BazClass;
 **Classes & Functions**
 * PHP keywords (echo, if, else, break, etc.) MUST be in lower case.
 * The PHP constants `true`, `false`, and `null` MUST be in lower case.
-* The `extends` and `implements` keywords MUST be declared on the same line as the class name.
-* Opening braces for classes MUST go on the next line, and closing braces MUST go on the next line after the body.
-* The var keyword MUST NOT be used to declare a property.
-* There MUST NOT be more than one property declared per statement.
-* Property or method names SHOULD NOT be prefixed with a single underscore to indicate protected or private visibility.
-* Visibility MUST be declared on all properties and methods; `abstract` and `final` MUST be declared before the visibility; `static` MUST be declared after the visibility.
-* Opening braces for methods MUST go on the next line, and closing braces MUST go on the next line after the body.
-* Method names MUST NOT be declared with a space after the method name.
-* There MUST NOT be a space after the opening parenthesis or before the closing parenthesis.
+* _Visibility_
+    * Property or method names SHOULD NOT be prefixed with a single underscore to indicate protected or private visibility.
+    * Visibility MUST be declared on all properties and methods; `abstract` and `final` MUST be declared before the visibility; `static` MUST be declared after the visibility.
+* _Classes_
+    * Opening braces for classes MUST go on the next line, and closing braces MUST go on the next line after the body.
+    * The `extends` and `implements` keywords MUST be declared on the same line as the class name.
+    * The var keyword MUST NOT be used to declare a property.
+    * There MUST NOT be more than one property declared per statement.
+* _Methods_
+    * Method names MUST NOT be declared with a space after the method name.
+    * There MUST NOT be a space after the opening parenthesis or before the closing parenthesis.
+    * In the argument list, there MUST NOT be a space before each comma, and there MUST be one space after each comma.
+    * Method arguments with default values MUST go at the end of the argument list.
+    * Opening braces for methods MUST go on the next line, and closing braces MUST go on the next line after the body.
+* _Control Structures_
+    * Control structure keywords MUST have one space after them.
+    * Opening parentheses for control structures MUST NOT have a space after them, and closing parentheses for control structures MUST NOT have a space before.
+    * There MUST be one space between the closing parenthesis and the opening brace
+    * Opening braces for control structures MUST go on the same line, and closing braces MUST go on the next line after the body.
+    * The structure body MUST be indented once
+    * The keyword `elseif` SHOULD be used instead of `else if` so that all control keywords look like single words.
+    * There MUST be a `//no break` comment when fall-through is intentional in a non-empty case body.
 
+Class and method example:
 ```php
 class ClassName extends ParentClass implements \ArrayAccess, \Countable
 {
@@ -72,10 +86,33 @@ class ClassName extends ParentClass implements \ArrayAccess, \Countable
     }
 }
 ```
+Control structure example:
+```php
+if ($expr1) {
+    // if body
+} else if ($expr2) {
+    // else if body;
+}
 
-* Control structure keywords MUST have one space after them; method and function calls MUST NOT.
-* Opening braces for control structures MUST go on the same line, and closing braces MUST go on the next line after the body.
-* Opening parentheses for control structures MUST NOT have a space after them, and closing parentheses for control structures MUST NOT have a space before.
+switch ($expr) {
+    case 0:
+        echo 'First case, with a break';
+        break;
+    case 1:
+        echo 'Second case, which falls through';
+        // no break
+    default:
+        echo 'Default case';
+        break;
+}
+```
+Function call examples:
+```php
+<?php
+bar();
+$foo->bar($arg1);
+Foo::bar($arg2, $arg3);
+```
 
 **Code example:**
 ```php
