@@ -24,13 +24,17 @@ Branch types:
 
 > Example: feature/adyen-payment-integration
 
+The workflow we've chosen closely matches GitHub's suggested "GitHub Flow":
+
+[https://guides.github.com/introduction/flow/](https://guides.github.com/introduction/flow/)
+
 **[⬆ back to top](#table-of-contents)**
 
 ---
 
 ### Why not Git-flow?
 
-Git-flow is centered around planning and deploying larger product releases. Compared to the feature branch workflow this requires additional branches and steps to perform deployments.
+Git-flow is centered around planning and deploying larger product releases. Compared to the feature branch workflow it requires additional branches and steps to perform deployments.
 
 We're a small team following the _"release early, release often"_ philosophy. We want new features in the hands of our users as quickly as possible. The Git-flow workflow adds unnecessary complexity that we feel risks delaying the deployment of new functionality.
 
@@ -62,14 +66,16 @@ During code review sessions we should primarily look for bugs or logic flaws as 
 
 ### The Git Commandments
 * Master should never contain broken or non-functional code
-* Only push to master if you're ready to deploy within a couple of hours
 * All new feature development is done in separate branches
 * Feature branches must have descriptive names
-* Quick/hot fixes can be done directly on master
+* Hotfixes / quick fixes can be done directly on master
 * Commits should contain single sets of functionality
 * Always write descriptive comments for commits
-* Request a code review when branched off functionality is completed
-* Avoid unnecessary merge commits, rebase on merge when possible
 * Squashing commits is optional, avoid long squash messages
+* Always rebase on merge when pulling to avoid unnecessary merge commits
+* Always use fast forward on merge to avoid unnecessary merge commits
+* Only use merge commits when solving conflicts
+* Request a code review when branched off functionality is completed
+* Only push to master if you’re ready to deploy within a couple of hours
 
 **[⬆ back to top](#table-of-contents)**
