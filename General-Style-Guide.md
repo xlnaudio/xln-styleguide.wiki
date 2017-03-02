@@ -31,8 +31,9 @@ my-directory/
 
 
 ## Whitespace
-* Identation MUST use soft tabs set to 4 spaces.
+* Code MUST use 4 spaces for indenting, not tabs.
 * Lines SHOULD be 80 characters or less with a 120 character soft limit and no hard limit.
+* Blank lines MAY be added to improve readability.
 
 **PHP/JS:**
 
@@ -42,7 +43,7 @@ my-directory/
 * Spaces MUST be used between operators and curly braces.
 * Files MUST end with a single newline character.
 * Blank lines SHOULD be used between a block and the next statement.
-* Blocks MUST NOT be padded with blank lines
+* Blocks MUST NOT be padded in the beginning and end with blank lines.
 
 **PHP:**
 ```php
