@@ -3,8 +3,9 @@
 ## Table of Contents 
 1. [The Golden Rule](#the-golden-rule)
 1. [Filenames](#filenames)
-1. [PHP/JS/CSS: Comments](#php-js-css-comments)
-1. [PHP/JS: Variables & Objects](#php-js-variables-objects)
+1. [Whitespace](#whitespace)
+1. [PHP/JS/CSS: Comments](#phpjscss-comments)
+1. [PHP/JS: Variables & Objects](#phpjs-variables-objects)
 
 ---
 
@@ -29,9 +30,45 @@ my-directory/
 
 
 
+## Whitespace
+* Identation MUST use soft tabs set to 4 spaces.
+* Lines SHOULD be 80 characters or less with a 120 character soft limit and no hard limit.
+
+**PHP/JS:**
+
+* There MUST be one space before and after the parenthesis in control statements.
+* Function calls MUST have no space before and one space after the parenthesis.
+* Spaces MUST NOT be used inside parenthesis and brackets
+* Spaces MUST be used between operators and curly braces.
+* Files MUST end with a single newline character.
+* Blank lines SHOULD be used between a block and the next statement.
+* Blocks MUST NOT be padded with blank lines
+
+**PHP:**
+```php
+function welcomeMessage($userName) {
+    return "Hello $userName, thanks for visiting";
+}
+
+if ($user->loggedIn) {
+    echo welcomeMessage($user->name);
+}
+
+$totalSum = $a + $b - $c;
+
+```
+**JS:**
+```js
+const user = { name: 'john doe' };
+```
+
+**[⬆ back to top](#table-of-contents)**
+
+
+
 ## PHP/JS/CSS: Comments
-Single line comments MUST be written as `// ` with a space after the last slash.
-You MUST place a new line before the comment unless it's the first line of a block.
+* Single line comments MUST be written as `// ` with a space after the last slash.
+* You MUST place a new line before the comment unless it's the first line of a block.
 
 ```php
 if (true) {
@@ -43,7 +80,7 @@ if (true) {
 }
 ```
 
-Multiline comments MUST be written as `/** */`, each new line starts with a single space and an asterisk ` *`.
+* Multiline comments MUST be written as `/** */`, each new line starts with a single space and an asterisk ` *`.
 ```php
 /**
  * This is
@@ -57,8 +94,8 @@ Multiline comments MUST be written as `/** */`, each new line starts with a sing
 
 
 ## PHP/JS: Variables & Objects
-Variables and objects MUST be written in `camelCase`.
-You MUST NOT chain multiple variable assignments.
+* Variables and objects MUST be written in `camelCase`.
+* You MUST NOT chain multiple variable assignments.
 
 **PHP**
 ```php
