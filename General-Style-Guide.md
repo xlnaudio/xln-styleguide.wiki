@@ -3,7 +3,7 @@
 ## Table of Contents 
 1. [The Golden Rule](#the-golden-rule)
 1. [Filenames](#filenames)
-1. [PHP/JS: Comments](#php-js-comments)
+1. [PHP/JS/CSS: Comments](#php-js-css-comments)
 1. [PHP/JS: Variables & Objects](#php-js-variables-objects)
 
 ---
@@ -29,9 +29,10 @@ my-directory/
 
 
 
-## PHP/JS: Comments
+## PHP/JS/CSS: Comments
 Single line comments MUST be written as `// ` with a space after the last slash.
 You MUST place a new line before the comment unless it's the first line of a block.
+
 ```php
 if (true) {
     // First line of block, no new line
@@ -41,6 +42,7 @@ if (true) {
     echo $a;
 }
 ```
+
 Multiline comments MUST be written as `/** */`, each new line starts with a single space and an asterisk ` *`.
 ```php
 /**
