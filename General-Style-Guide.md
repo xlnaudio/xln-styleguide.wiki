@@ -3,8 +3,8 @@
 ## Table of Contents 
 1. [The Golden Rule](#the-golden-rule)
 1. [Filenames](#filenames)
-1. [PHP/JS - Comments](#php-js-comments)
-1. [PHP/JS - Variables & Objects](#php-js-variables-objects)
+1. [PHP/JS: Comments](#php-js-comments)
+1. [PHP/JS: Variables & Objects](#php-js-variables-objects)
 
 ---
 
@@ -29,11 +29,10 @@ my-directory/
 
 
 
-## PHP/JS - Comments
+## PHP/JS: Comments
 Single line comments MUST be written as `// ` with a space after the last slash.
 You MUST place a new line before the comment unless it's the first line of a block.
 ```php
-
 if (true) {
     // First line of block, no new line
     $a = "foo";
@@ -55,8 +54,9 @@ Multiline comments MUST be written as `/** */`, each new line starts with a sing
 
 
 
-## PHP/JS - Variables & Objects
-Variables and objects MUST be written in `camelCase`. You MUST NOT chain multiple variable assignments.
+## PHP/JS: Variables & Objects
+Variables and objects MUST be written in `camelCase`.
+You MUST NOT chain multiple variable assignments.
 
 **PHP**
 ```php
