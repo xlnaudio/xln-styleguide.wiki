@@ -3,7 +3,6 @@
 ## Table of Contents 
   1. [General style rules](#general-style-rules)
     - [Protocol](#protocol)
-    - [Indentation](#indentation)
     - [Comments](#comments)
   1. [HTML style rules](#html-style-rules)
     - [Multimedia fallback](#multimedia-fallback)
@@ -25,13 +24,6 @@ Omit the protocol from embedded resources - prevents mixed content issues and re
 <!-- Recommended -->
 <script src="//www.google.com/js/gweb/analytics/autotrack.js"></script>
 ```
-
-**[⬆ back to top](#table-of-contents)**
-
----
-
-### Indentation
-Soft tabs (4 spaces) for indentation 
 
 **[⬆ back to top](#table-of-contents)**
 
